@@ -276,7 +276,7 @@ export default function SettingsPage() {
           {!hasSkills ? (
             <div className="text-center py-8">
               <p className="text-muted-foreground mb-4">
-                You haven't added any skills yet.
+                You haven&apos;t added any skills yet.
               </p>
             </div>
           ) : (
@@ -571,7 +571,7 @@ export default function SettingsPage() {
                 {user?.skills?.length === 0 ? (
                   <div className="text-center py-8">
                     <p className="text-muted-foreground mb-4">
-                      You haven't added any skills yet.
+                      You haven&apos;t added any skills yet.
                     </p>
                     <Button
                       variant="secondary"

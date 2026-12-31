@@ -142,7 +142,7 @@ export default function SignInPage() {
               {loading ? "Loading..." : "Sign In"}
             </Button>
             <p className="text-sm text-muted-foreground text-center">
-              Don't have an account?{" "}
+              Don&apos;t have an account?{" "}
               <Link
                 href="/auth/register"
                 className="text-primary hover:underline"
