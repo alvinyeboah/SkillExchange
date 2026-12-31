@@ -324,7 +324,7 @@ export default function Challenges() {
                 <CardContent className="space-y-4">
                   <div className="flex items-center justify-center space-x-2 text-sm text-muted-foreground">
                     <Bell className="w-4 h-4" />
-                    <span>Don't miss out on upcoming challenges.</span>
+                    <span>Don&apos;t miss out on upcoming challenges.</span>
                   </div>
                   <div className="flex justify-center">
                     <Button variant="outline" className="w-full sm:w-auto">
@@ -437,7 +437,7 @@ export default function Challenges() {
                   <CardContent className="space-y-4">
                     <div className="flex items-center justify-center space-x-2 text-sm text-muted-foreground">
                       <Bell className="w-4 h-4" />
-                      <span>We're always working on exciting new challenges. Stay tuned!</span>
+                      <span>We&apos;re always working on exciting new challenges. Stay tuned!</span>
                     </div>
                     <div className="flex justify-center">
                       <Button variant="outline" className="w-full sm:w-auto">

@@ -1,6 +1,7 @@
 import localFont from "next/font/local";
 import "./globals.css";
 import { Metadata } from "next";
+import Script from "next/script";
 import MainLayout from "./MainLayout";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { SpeedInsights } from "@vercel/speed-insights/next"
@@ -109,7 +110,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="icon" type="image/x-icon" sizes="48x48" href="/favicon.ico" />
-        <script src="https://js.paystack.co/v1/inline.js"></script>
+        <Script src="https://js.paystack.co/v1/inline.js" strategy="beforeInteractive" />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased transition-colors duration-300`}

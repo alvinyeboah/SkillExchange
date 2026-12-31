@@ -836,7 +836,7 @@ export default function UserDashboard() {
                 <div className="flex flex-col items-center justify-center h-[300px]">
                   <Briefcase className="h-12 w-12 text-muted-foreground mb-4" />
                   <p className="text-lg text-muted-foreground">
-                    You haven't requested any services yet
+                    You haven&apos;t requested any services yet
                   </p>
                   <Button asChild className="mt-4">
                     <Link href="/marketplace">Request a Service</Link>

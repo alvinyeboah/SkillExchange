@@ -139,7 +139,7 @@ export function ServiceRequestForm({
                 <Input type="date" {...field} />
               </FormControl>
               <FormDescription>
-                Choose a date you'd like the project completed by.
+                Choose a date you&apos;d like the project completed by.
               </FormDescription>
               <FormMessage />
             </FormItem>
